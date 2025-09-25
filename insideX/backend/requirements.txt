@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pathway[all]
+requests
+yfinance
+sentence-transformers
+anthropic
+python-dotenv
+websockets
+chromadb
+pymongo
